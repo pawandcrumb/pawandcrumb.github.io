@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet Treats | Paw &amp; Crumb</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#6D4C37">
+</head>
+<body>
+<main class="home">
+<section class="hero">
+<h1>Treats worth <span class="light"><em>sitting</em> pretty for.</span></h1>
+<p>Small-batch treats for dogs and cats.</p>
+<p><a class="btn" href="dogs.html">Shop dog treats</a> <a class="btn alt" href="cats.html">Shop cat treats</a></p>
+</section>
+<section class="title"><div class="eyebrow">Shop by pet</div><h2>Who are we spoiling today?</h2></section>
+<div class="pets">
+<a href="dogs.html"><img src="logo.png" alt=""><b>Dog treats</b><span>Shop now</span></a>
+<a href="cats.html"><img src="logo.png" alt=""><b>Cat treats</b><span>Shop now</span></a>
+</div>
+<section class="title"><h2>Customer favourites</h2></section>
+<div class="wrap"><div class="grid" id="products"></div></div>
+<a class="story" href="about.html"><div class="eyebrow">Our story</div><p id="teaser"></p></a>
+</main>
+<script src="config.js"></script><script src="app.js"></script><script>layout("index.html");showProducts();catalog().then(d=>$("#teaser").textContent=d.settings.about.split("\n")[0]).catch(()=>{})</script>
+</body>
+</html>

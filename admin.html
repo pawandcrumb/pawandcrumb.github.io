@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin | Paw &amp; Crumb</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#6D4C37">
+</head>
+<body>
+<main>
+<h1>Shop Admin</h1>
+<form class="panel" id="login" style="max-width:420px"><label>Password<input type="password" id="pw" required autocomplete="current-password"></label><button>Sign in</button></form>
+<div id="msg" role="status"></div>
+<div id="admin" hidden>
+<p class="row"><span><button class="alt" data-tab="orders">Orders</button> <button class="alt" data-tab="treats">Treats</button> <button class="alt" data-tab="info">Shop info &amp; delivery</button></span><button class="alt" id="out">Sign out</button></p>
+<section id="orders"></section>
+<section id="treats" hidden>
+<form class="panel" id="treat"><h2 id="formTitle">Add a treat</h2><input type="hidden" name="id">
+<label>Name<input name="name" required maxlength="80"></label>
+<label>For<select name="pet"><option value="dog">Dogs</option><option value="cat">Cats</option></select></label>
+<label>Price in $<input name="price" type="number" step="0.01" min="0" required></label>
+<label>Size or weight<input name="size" maxlength="60"></label>
+<label>Description and ingredients<textarea name="description" maxlength="600" rows="3"></textarea></label>
+<label>Picture<input type="file" id="file" accept="image/*"></label>
+<div class="pic" style="width:150px;margin-bottom:12px"><img id="preview" class="ph" src="logo.png" alt="Picture preview"></div>
+<label><input type="checkbox" name="active" checked style="width:auto"> Show in the shop</label>
+<button>Save treat</button> <button type="button" class="alt" id="clear">Cancel</button></form>
+<div class="panel" id="list"></div></section>
+<form class="panel" id="info" hidden><label>About us<textarea name="about" rows="8" maxlength="3000"></textarea></label>
+<label>Phone number<input name="phone" maxlength="30"></label><label>Instagram<input name="instagram" maxlength="60"></label>
+<label>Delivery note (shown when there is no delivery fee)<input name="delivery" maxlength="200"></label>
+<div class="two"><label>Delivery fee in $<input name="deliveryFee" type="number" min="0" step="0.01" placeholder="3"></label>
+<label>Free delivery for orders above $<input name="freeAbove" type="number" min="0" step="0.01" placeholder="30"></label></div>
+<label>Whish Money phone number (customers will see it)<input name="whish" type="tel" maxlength="30"></label><button>Save</button></form>
+</div></main>
+<script src="config.js"></script><script src="app.js"></script><script src="admin.js"></script>
+</body>
+</html>

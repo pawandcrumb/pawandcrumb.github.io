@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Story | Paw &amp; Crumb</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#6D4C37">
+</head>
+<body>
+<main style="max-width:700px" class="center"><img src="logo.png" alt="" style="height:110px"><h1>Our Story</h1><div id="about" style="white-space:pre-line;font-size:18px">Loading…</div></main>
+<script src="config.js"></script><script src="app.js"></script><script>layout("about.html");catalog().then(d=>$("#about").textContent=d.settings.about).catch(()=>fail($("#about")))</script>
+</body>
+</html>
